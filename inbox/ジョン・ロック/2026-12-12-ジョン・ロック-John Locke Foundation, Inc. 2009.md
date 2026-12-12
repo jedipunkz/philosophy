@@ -1,0 +1,4195 @@
+---
+source: "https://archive.org/details/524780-john-locke-foundation-2009"
+title: "John Locke Foundation, Inc. 2009"
+author: ""
+year: "2012"
+captured_at: "2026-12-12T05:45:23Z"
+updated_at: "2026-12-12T05:45:23Z"
+capture_tool: "scrapem-book"
+source_name: "archive"
+keyword: "ジョン・ロック"
+query: "John Locke"
+plain_text_url: "https://archive.org/download/524780-john-locke-foundation-2009/524780-john-locke-foundation-2009_djvu.txt"
+public_domain: true
+subjects:
+tags:
+  - "近代哲学"
+  - "経験論"
+  - "社会契約論"
+status: raw
+---
+
+# John Locke Foundation, Inc. 2009
+
+- 著者: -
+- 初版: 2012
+- 情報源: [archive](https://archive.org/details/524780-john-locke-foundation-2009)
+- パブリックドメイン: ✓
+
+## Obsidian Links
+
+- キーワード: [[ジョン・ロック]]
+- 研究動向: [[ジョン・ロック-現代研究動向]]
+
+## Full Text
+
+lefile GRAPHIC
+
+print
+
+DO NOT PROCESS I As Filed Data
+
+I
+
+DLN: 93493319059790
+
+Form 990
+
+Department of the Treasury
+Internal Revenue Service
+
+Return of Organization Exempt From Income Tax
+
+Under section 501(c), 527, or 4947(a)(1) of the Internal Revenue Code (except black lung
+
+benefit trust or private foundation)
+
+Hhe organization may have to use a copy of this return to satisfy state reporting requirements
+
+M B No 1545-0047
+
+2009
+
+Open to Public
+Inspection
+
+A For the 2009 c alendar year, or tax year beginning 07-01-2009 and ending 06-30-2010
+
+B Check if applicable
+
+| Address change
+
+| Name change
+
+| Initial return
+
+| Terminated
+
+| Amended return
+
+| Application pending
+
+Please
+use IRS
+label or
+print or
+type. See
+Specific
+Instruc-
+tions.
+
+C Name of organization
+THE JOHN LOCKE FOUNDATION INC
+
+D Employer identification number
+
+56-1656943
+
+Doing Business As
+
+E Telephone number
+
+Number and street (or P box if mail is not delivered to street address)
+200 W MORGAN ST 200
+ROOM/SUITE 200
+
+Room/suite
+
+G Gross receipts $ 3,624,293
+
+City or town, state or country, and ZIP + 4
+RALEIGH, NC 27601
+
+F Name and address of principal officer
+
+I Tax-exempt status p" 501(c) ( 3 ) ^ (insert no ) |~~ 4947(a)(1) or | 527
+
+J Website: ► WWW JO H N LO C KE ORG
+
+H(a) Is this a group return for
+
+affiliates? P Yes F"No
+
+H(b) Are all affiliates included? |~~ Yes |~~ No
+
+If "No," attach a list (see instructions)
+H(c) Group exemption number
+
+K Form of organization p" Corporation | Trust | Association | Other
+
+L Year of formation
+
+M State of legal domicile
+
+Part I
+
+1
+
+Summary
+
+2
+3
+4
+5
+6
+
+7a
+b
+
+Briefly describe the organization's mission or most significant activities
+
+THE PURPOSE OF THE FOUNDATION IS TO CON DUCT RESEARCH, DISSEMINATE INFORMATION, AND ADVANCE PUBLIC
+UNDERSTANDING OFSOCIETY BASED ON THE PRINCIPLES OFINDIVIDUAL LIBERTY, THE VOLUNTARY EXCHANGES OF
+A FREE MARKET ECONOMY, AND LIMITED GOVERNMENT THE FOUNDATION SHALL GIVE PRIORITY TO NORTH
+CAROLINA STATE PUBLIC POLICY ISSUES AND NATIONAL ISSUES AFFECTING NORTH CAROLINA
+
+Check this box if the organization discontinued its operations or disposed of more than 25% of its net assets
+
+Number of voting members of the governing body (Part VI, line la) 3
+
+N umber of independent voting members of the governing body (P art V I , line 1 b) .... 4
+
+Totalnumberofemployees(PartV,line2a) 5
+
+Total number of volunteers (estimate if necessary) .... 6
+
+Total gross unrelated business revenue from Part VIII, column (C), line 12 7a
+
+Net unrelated business taxable income from Form 990-T, line 34 7b
+
+16
+
+15
+
+43
+
+8 Contributions and grants (Part VIII, line lh)
+
+9 Program service revenue (Part VIII, line 2g)
+
+10 Investment income (Part VIII, column (A), lines 3, 4, and 7d ) .
+
+11 Other revenue (Part VIII, column (A), lines 5, 6d, 8c, 9c, 10c, and lie)
+
+12 Total revenue— add lines 8 through 11 (must equal Part VIII, column (A), line
+12)
+
+Prior Year
+
+3,189,977
+
+67,559
+
+134
+
+33,979
+
+3,291,649
+
+Current Year
+
+3,529,484
+
+81,315
+
+62
+
+13,1 10
+
+3,623,97 1
+
+i
+
+13 Grantsandsimilaramountspaid(PartIX,column(A),linesl-3) .
+
+14 Benefitspaidtoorformembers(PartIX,column(A),line4)
+
+15 Salaries, other compensation, employee benefits (Part IX, column (A), lines 5-
+10)
+
+16a Professional fundraising fees (Part IX, column (A ), line 1 le) ....
+
+b Total fundraising expenses (Part IX, column (D), line 25) ^- 276,020
+
+17 Other expenses (Part IX, column (A), lines lla-lld, llf-24f) ....
+
+18 Total expenses Add lines 13-17 (must equal Part IX, column (A), line 25)
+
+19 Revenue less expenses Subtract line 18 from line 12
+
+1,831,775
+
+1,849,934
+
+40,000
+
+1,559,105
+
+1,699,274
+
+3,430,880
+
+3,549,208
+
+■139,231
+
+74,763
+
+u
+
+Beginning of Current
+Year
+
+End of Year
+
+20
+21
+22
+
+Total assets (Part X, line 16)
+
+Total liabilities (Part X, line 26)
+
+Net assets or fund balances Subtract line 21 from line 20
+
+367,768
+
+379,388
+
+140,802
+
+77,658
+
+226,966
+
+301,730
+
+Part II
+
+Sign
+Here
+
+Signature Block
+
+Under penalties of perjury, I declare that I have examined this return, including accompanying schedules and statements, and to the best of my knowledge
+and belief, it is true, correct, and complete Declaration of preparer (other than officer) is based on all information of which preparer has any knowledge
+
+2010-11-15
+
+Signature of officer
+JOHN HOOD PRESIDENT
+
+Date
+
+Type or print name and title
+
+Paid
+
+Preparer's
+Use Only
+
+Preparer's L
+
+signature i CHUCK AVERRE
+
+Date
+
+2010-11-15
+
+Check if
+self-
+
+empolyed ► J
+
+Preparer's identifying number
+(see instructions)
+
+Firm's name (or yours L HOLLINGSWORTH AVENT AVERRE & PURVIS PA
+if self-employed), W
+
+EIN y
+
+address, and ZIP + 4 " 200 W MILLBROOK ROAD
+RALEIGH, NC 27609
+
+Phone no ► (919) 848-4100
+
+May the IRS discuss this return with the preparer shown above 7 (see instructions)
+
+I - Yes I - N<
+
+For Privacy Act and Paperwork Reduction Act Notice, see the separate instructions.
+
+Cat No 11282Y
+
+Form 990 (2009)
+
+Form 990 (2009) Page 2
+
+Part III
+
+Statement of Program Service Accomplishments
+
+1 Briefly describe the organization's mission
+
+THE PURPOSE OF THE FOUNDATION IS TO CON DUCT RESEARCH, DISSEMINATE INFORMATION, AND ADVANCE PUBLIC
+UNDERSTANDING OFSOCIETY BASED ON THE PRINCIPLES OFINDIVIDUAL LIBERTY, THE VOLUNTARY EXCHANGES OFA FREE
+MARKET ECONOMY, AND LIMITED GOVERNMENT THE FOUNDATION SHALL GIVE PRIORITY TO NORTH CAROLINA STATE PUBLIC
+POLICY ISSUES AND NATIONAL ISSUES AFFECTING NORTH CAROLINA
+
+2 Did the organization undertake any significant program services during the year which were not listed on
+
+the prior Form 990 or 990-EZ? |~~ Yes p" No
+
+If "Yes," describe these newservices on Schedule
+
+3 Did the organization cease conducting, or make significant changes in how it conducts, any program
+
+services 7 I Yes p" No
+
+If "Yes," describe these changes on Schedule
+
+4 Describe the exempt purpose achievements for each of the organization's three largest program services by expenses
+Section 501(c)(3) and 501(c)(4) organizations and section 4947(a)(1) trusts are required to report the amount of grants and
+allocations to others, the total expenses, and revenue, if any, for each program service reported
+
+4a (Code ) (Expenses $ 2,947,765 including grants of $ ) (Revenue $ 81,315)
+
+THE FOUNDATION DISSEMINATES ITS RESEARCH VIA A VARIETY OF PUBLICATIONS, A CIRCULATION OF WHICH AMOUNTS TO APPROXIMATELY 185,000 THE
+PUBLICATIONS ARE ALSO AVAILABLE ON THE FOUNDATION'S WEBSITE IN ADDITION, THE FOUNDATION HOSTS LUNCHEONS AND OTHER LIVE MEETINGS FEATURING
+SPEAKERS OF LOCAL AND NATIONAL INTEREST THESE MEETING REACH APPROXIMATELY 4,000 ATTENDEES ANNUALLY
+
+4b (Code ) (Expenses $ including grants of $ ) (Revenue $ )
+
+4c (Code ) (Expenses $ including grants of $ ) (Revenue $
+
+4d O ther program services (Describe in Schedule O )
+
+(Expenses $ including grants of $ ) (Revenue $
+
+4e Total program service ex pe rises 2,947,765
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Part IV
+
+Page 3
+
+Checklist of Required Schedules
+
+1 Is the organization described in section 501(c)(3) or4947(a)(l) (otherthan a private foundation) 7 If "Yes, "
+complete Schedule ,4®
+
+2 Is the organization required to complete Schedule B, Schedule of Contributors 7 ®
+
+3 Did the organization engage in direct or indirect political campaign activities on behalf of or in opposition to
+candidates for public office 7 If "Yes," complete Schedule C, Part I
+
+4 Section 501(c)(3) organizations. Did the organization engage in lobbying activities 7 If "Yes," complete Schedule C,
+Part II
+
+5 Section 501(c)(4), 501(c)(5), and 501(c)(6) organizations. Is the organization subjectto the section 6033(e)
+notice and reporting requirement and proxy tax 7 If "Yes," complete Schedule C, Part III ....
+
+6 Did the organization maintain any donor advised funds or any similar funds or accounts where donors have the
+right to provide advice on the distribution or investment of amounts in such funds or accounts 7 If "Yes," complete
+Schedule D, Part 7®
+
+7 Did the organization receive or hold a conservation easement, including easements to preserve open space,
+the environment, historic land areas or historic structures 7 If "Yes ," complete Schedule D, Part 77® .
+
+8 Did the organization maintain collections of works of art, historical t re as u res, or other similar assets 7 If "Yes, "
+complete Schedule D, Part III ®
+
+9 Did the organization report an amount in Part X, line 21, serve as a custodian foramounts not listed in Part X, or
+provide credit counseling, debt management, credit repair, or debt negotiation services 7 If "Yes,"
+
+complete Schedule D, Part 71/®
+
+10 Did the organization, directly or through a related organization, hold assets in term, permanent, or quasi-
+endowments 7 If "Yes," complete Schedule D, Part i/®
+
+11 Is the organization's answer to any of the following questions "Yes" 7 If so,complete Schedule D,
+
+Parts VI, VII, VIII, IX, or X as applicable ®
+
+# D id the organization report an amount for land, buildings, and equipment in Part X, ImelO 7 If "Yes, " complete
+Schedule D, Part VI.
+
+# Did the organization report an amount for investments— other securities in Part X, line 12 that is 5% or more of
+its total assets reported in Part X, line 16 7 If "Yes," complete Schedule D, Part VII.
+
+# D id the organization report an amount for investments — program related in Part X, line 13 that is 5% or more of
+its total assets reported in Part X, line 16 7 If "Yes," complete Schedule D, Part VIII.
+
+#Did the organization re port an amount forotherassets mPartX,hne 1 5 that is 5% ormoreofitstotalassets
+reported in Part X, line 16 7 If "Yes," complete Schedule D, Part IX.
+
+# Did the organization report an amount for other liabilities in Part X, line 25 7 If "Yes," complete Schedule D, Part X.
+
+# Did the organization's separate or consolidated financial statements for the tax year include a footnote that
+addresses the organization's liability for uncertain tax positions under FIN 48 7 If "Yes," complete Schedule D, Part
+X.
+
+12 Did the organization obtain separate, independent audited financial statements for the tax year 7 If "Yes," complete
+Schedule D, Parts XI, XII, and XIII ®
+
+12A Was the organization included in consolidated, independent audited financial statements forthe tax year 7 Yes No
+
+If "Yes," completing Schedule D, Parts XI, XII, and XIII is optional ® 12A No
+
+13 Is the organization a school described in section 170(b)(1) (A )(n) 7 If "Yes, "complete Schedule E
+
+14a D id the organization maintain an office, employees, or agents outs ide of the U nited States 7 ....
+
+b Did the organization have aggregate revenues or expenses of more than $10,000 from grantmaking, fundraising, business, and program
+service activities outside the United States 7 If "Yes," complete Schedule F, Part I
+
+15 Did the organization report on Part IX, column (A), line 3, more than $5,000 of grants or assistance to any
+organization or entity located outside the U S 7 If "Yes," complete Schedule F, Part II .
+
+16 Did the organization report on Part IX, column (A), line 3, more than $5,000 ofaggregate grants orassistance to
+individuals located outside the U S 7 If "Yes," complete Schedule F, Part III .
+
+17 Did the organization report a total ofmore than $15,000, ofexpenses for professional fundraising services on
+Part IX, column (A ), lines 6 and lie 7 If "Yes," complete Schedule C, Part I
+
+18 Did the organization report more than $15,000 total of fundrais ing event gross income and contributions on Part
+VIII, lines lc and 8a 7 If "Yes," complete Schedule G, Part II
+
+19 Did the organization report more than $15,000 of gross income from gaming activities on Part VIII, line 9a 7 If
+"Yes, " complete Schedule C, Part III
+
+20 Did the organization operate one or more hospitals 7 If "Yes," complete Schedule H
+
+Yes
+
+No
+
+1
+
+Yes
+
+2
+
+Yes
+
+■a
+
+No
+
+No
+
+5
+
+6
+
+No
+
+7
+
+No
+
+8
+
+No
+
+9
+
+No
+
+10
+
+No
+
+11
+
+Yes
+
+12
+
+Yes
+
+13
+
+No
+
+14a
+
+N o
+
+14b
+
+N o
+
+15
+
+N o
+
+16
+
+N o
+
+17
+
+No
+
+18
+
+N o
+
+17
+
+No
+
+20
+
+No
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Checklist of Required Schedules (continued)
+
+21 Did the organization report more than $5,000 of grants and other assistance to governments and organizations in
+the U nited States on Part IX, column (A ), line l 7 If "Yes," complete Schedule I, Parts I and II .
+
+22 Did the organization report more than $5,000 of g rants and otherassistance to individuals in the United States
+on Part IX, column (A ), line 2 7 If "Yes," complete Schedule I, Parts I and III
+
+23 Did the organization answer "Yes" to Part VII, Section A, questions 3, 4, or 5, about compensation ofthe
+organization's current and former officers, directors, trustees, key employees, and highest compensated
+employees 7 If "Yes," complete Schedule J
+
+24a Did the organization have a tax-exempt bond issue with an outstanding principal amount of more than $100,000
+as ofthe last day ofthe year, that was issued after December 31, 2 00 2 7 If "Yes, " answer questions 24b-24d and
+complete Schedule K. If "No, "go to line 25
+
+b Did the organization invest any proceeds of tax-exempt bonds beyond a temporary period exception 7 .
+
+c Did the organization maintain an escrow account other than a refunding escrow at any time during the year
+
+to defease any tax-exempt bonds 7
+
+d Did the organization act as an "on behalf of" issuer for bonds outstanding at any time during the year 7 .
+
+25a Section 501(c)(3) and 501(c)(4) organizations. Did the organization engage in an excess benefit transaction with
+a disqualified person during the year 7 If "Yes," complete Schedule L, Part I
+
+b Is the organization aware that it engaged in an excess benefit transaction with a disqualified person in a prior
+year, and that the transaction has not been reported on any ofthe organization's prior Forms 990 or 990-EZ 7 If
+"Yes, " complete Schedule L, Part I
+
+26 Was a loan to or by a current or former officer, director, trustee, key employee, highly compensated employee, or
+disqualified person outstanding as of the end of the organization's tax year 7 If "Yes, "complete Schedule L,
+
+Part II
+
+27 Did the organization provide a grant or other assistance to an officer, director, trustee, key employee, substantial
+contributor, or a grant selection committee member, or to a person related to such an individual 7 If "Yes,"
+complete Schedule L, Part III
+
+28 Was the organization a party to a business transaction with one ofthe following parties 7 (see Schedule L, Part IV
+instructions for applicable filing thresholds, conditions, and exceptions)
+
+a A current or former officer, director, trustee, or key employee 7 If "Yes," complete Schedule L, Part
+IV
+
+b A family memberofa current orformerofficer, director, trustee, or key employee 7 If "Yes,"
+complete Schedule L, Part IV
+
+c An entity ofwhich a current or former officer, director, trustee, or key employee ofthe organization (or a family
+member) was an officer, director, trustee, or owner 7 If "Yes," complete Schedule L, Part IV .
+
+29 Did the organization receive more than $25,000 in non-cash contributions 7 If "Yes, "complete Schedule M
+
+30 Did the organization receive contributions of art, historical treasures, or other similar assets, or qualified
+conservation contributions 7 If "Yes," complete Schedule M
+
+31 Did the organization liquidate, terminate, or dissolve and cease operations 7 If "Yes," complete Schedule N,
+Part I
+
+32 Did the organization sell, exchange, dispose of, or transfer more than 25% of its net assets 7 If "Yes," complete
+Schedule N, Part II
+
+33 Did the organization own 100% of an entity disregarded as separate from the organization under Regulations
+sections 301 7701-2 and 301 7701-3 7 If "Yes," complete Schedule R, Part I
+
+34 Was the organization related to any tax-exempt or taxable entity 7 If "Yes," complete Schedule R, Parts II, III, IV,
+and V, line 1
+
+35 Is any related organization a controlled entity within the meaning ofsection 512(b)(13) 7 If "Yes, "complete
+Schedule R, Part V, line 2
+
+36 Section 501(c)(3) organizations. Did the organization make any transfers to an exempt non-charitable related
+organization 7 If "Yes," complete Schedule R, Part V, line 2
+
+37 Did the organization conduct more than 5% of its activities through an entity that is not a related organization
+and that is treated as a partnership for federal income tax purposes 7 If "Yes," complete Schedule R, Part VI
+
+38 Did the organization complete Schedule O and provide explanations in Schedule O for Part VI, lines 11 and 19 7
+Note. AIIForm 990 filersarerequiredtocompleteScheduleO
+
+Page 4
+
+Part IV
+
+21
+
+No
+
+22
+
+No
+
+23
+
+No
+
+24a
+
+No
+
+24b
+
+24c
+
+24d
+
+25a
+
+No
+
+25b
+
+No
+
+26
+
+No
+
+27
+
+No
+
+28a
+
+N o
+
+28b
+
+N o
+
+28c
+
+No
+
+29
+
+M n
+yi O
+
+30
+
+N o
+
+31
+
+N o
+
+32
+
+N o
+
+33
+
+N o
+
+34
+
+N o
+
+35
+
+N o
+
+36
+
+N o
+
+-) —J
+Si
+
+No
+
+38
+
+No
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Part V
+
+Page 5
+
+Statements Regarding Other IRS Filings and Tax Compliance
+
+2a
+
+3a
+
+4a
+
+5a
+
+6a
+
+a
+b
+
+10
+a
+b
+
+11
+a
+b
+
+la Enter the number reported in Box 3 of Form 1096 , Annual Summary and Transmittal
+of U.S. Information Returns. Enter -0- if not applicable ....
+
+b Enterthe numberofForms W-2G included in line la Enter -0- if not applicable
+
+la
+
+lb
+
+22
+
+Did the organization comply with backup withholding rules for reportable payments to vendors and reportable
+gaming (gambling) winnings to prize winners 7
+
+Enter the number of employees reported on Form W-3, Transmittal of Wage and Tax
+Statements filed for the calendar year ending with or within the year covered by this
+return 2a
+
+43
+
+If at least one is reported on line 2a, did the organization file all required federal employment tax returns 7
+Note: Ifthe sum ofhnes la and 2a is greaterthan 250, you may be required to e-file this return (see
+instructions )
+
+Did the organization have unrelated business gross income of $1,000 or more during the year covered by this
+return 7
+
+b If "Yes," has it filed a Form 990-T for this year 7 If "No," provide an explanation in Schedule O
+
+At any time during the calendar year, did the organization have an interest in, or a signature or other authority
+over, a financial account in a foreign country (such as a bank account, securities account, or other financial
+account) 7
+
+If "Yes," enterthe name ofthe foreign country
+
+See the instructions for exceptions and filing requirements for Form TD F 90-22 1, Report of Fo reign Bank and
+Financial A ccounts
+
+Was the organization a party to a prohibited tax shelter transaction at any time during the tax year 7 .
+
+Did any taxable party notify the organization that it was or is a party to a prohibited tax shelter transaction 7
+
+If "Yes" to line 5a or 5b, did the organization file Form 8886-T, Disclosure by Tax-Exempt Entity Regarding
+Prohibited Tax Shelter Transaction 7
+
+Does the organization have annual gross receipts that are normally greaterthan $100,000, and did the
+organization solicit any contributions that were not tax deductible 7
+
+If "Yes," did the organization include with every solicitation an express statement that such contributions or gifts
+were not tax deductible 7
+
+Organizations that may receive deductible contributions under section 170(c).
+
+Did the organization receive a payment in excess of $75 made partly as a contribution and partly for goods and
+services provided to the payor 7
+
+If "Y es, "did the org am zation notify the donorofthe value ofthe goods orserv ices provided 7
+
+Did the organization sell, exchange, or otherwise dispose of tangible personal property forwhich it was required to
+file Form 8282 7
+
+d If "Yes," indicate the number of Forms 8282 filed during the year
+
+7d
+
+Did the organization, during the year, receive any funds, directly or indirectly, to pay premiums on a personal
+benefit contract 7
+
+Did the organization, during the year, pay premiums, directly or indirectly, on a personal benefit contract 7 .
+
+For all contributions of qualified intellectual property, did the organization file Form 8899 as required 7 .
+
+For contributions of cars, boats, airplanes, and other vehicles, did the organization file a Form 1098-C as
+required 7
+
+Sponsoring organizations maintaining donor advised funds and section 509(a)(3) supporting organizations. Did
+
+the supporting organization, or a donor advised fund maintained by a sponsoring organization, have excess
+business holdings at any time during the year 7
+
+Sponsoring organizations maintaining donor advised funds.
+
+Didtheorganizationmakeanytaxabledistnbutionsundersection4966 7
+
+Did the organization make a distribution to a donor, donor advisor, or related person 7
+
+Section 501(c)(7) organizations. Enter
+
+Initiation fees and capital contributions included on Part VIII, line 12
+
+Gross receipts, included on Form 990, Part VIII, line 12, for public use ofclub
+facilities
+
+Section 501(c)(12) organizations. Enter
+
+Gross income from members or shareholders
+
+10a
+
+10b
+
+Gross income from other sources (Do not net amounts due or paid to other sources
+against amounts due or received from them )
+
+11a
+
+lib
+
+12a Section 4947(a)(1) non-exempt charitable trusts. Is the organization filing Form 990 in lieu ofForm 1041 7
+b If "Yes," enter the amount of tax - exempt interest received oraccrued during the
+
+year
+
+12b
+
+lc
+
+2b
+
+3a
+
+3b
+
+4a
+
+5a
+
+5b
+
+5c
+
+6a
+
+6b
+
+7a
+
+7b
+
+7c
+
+7e
+
+7f
+
+7g
+
+7h
+
+9a
+
+9b
+
+12a
+
+Yes No
+
+Yes
+
+Yes
+
+No
+
+No
+
+No
+
+No
+
+No
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Part VI
+
+Page 6
+
+Governance, Management, and Disclosure For each "Yes" response to lines 2 through 7b
+below, and for a "No" response to lines 8a, 8b, or 10b below, describe the circumstances,
+processes, or changes in Schedule O. See instructions.
+
+Section A. Governing Body and Management
+
+la
+b
+
+2
+
+la
+
+lb
+
+16
+
+15
+
+5
+6
+
+7a
+
+Enterthe number of voting members ofthe governing body
+
+Enter the number of voting members that are independent
+
+Did any officer, director, trustee, or key employee have a family relationship or a business relationship with any
+other officer, director, trustee, or key employee 7
+
+Did the organization delegate control over management duties customarily performed by or underthe direct
+supervision of officers, directors or trustees, or key employees to a management company or other person 7
+
+Did the organization make any significant changes to its organizational documents since the prior Form 990 was
+filed 7
+
+Did the organization become aware during the year of a material diversion ofthe organization's assets 7
+
+Does the organization have members or stockholders 7
+
+Does the organization have members, stockholders, or other persons who may elect one or more members ofthe
+governing body 7
+
+A re any decisions ofthe governing body subject to approval by members, stockholders, or other persons 7
+
+Did the organization contemporaneously document the meetings held or written actions undertaken during the
+year by the following
+
+The governing body 7
+
+Each committee with authority to act on behalf of the governing body 7
+
+Is there any officer, director, trustee, or key employee listed in Part VII, Section A, who cannot be reached at the
+organization's mailing address 7 If "Yes," provide the names and addresses in Schedule O
+
+7a
+
+7b
+
+8a
+
+8b
+
+Yes
+
+Yes
+
+Yes
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+Section B. Policies (This Section B reguests information about policies not reguired by the Internal
+Revenue Code.)
+
+10a Does the organization have local chapters, branches, or affiliates 7
+
+b If "Yes, "does the organization have written policies and procedures governing the activities of such chapters,
+affiliates, and branc hes to ens ure their operations are cons istent with those of the organization 7 ....
+
+11 Has the organization provided a copy ofthis Form 990 to all members of its governing body before filing the form 7
+
+11A Describe in Schedule O the process, if any, used by the organization to reviewthe Form 990
+
+12a Does the organization have a written conflict of interest policy 7 If "No," go to line 13
+
+Are officers, directors ortrustees, and key employees required to disclose annually interests that could give rise
+to conflicts 7
+
+Does the organization regularly and consistently monitor and enforce compliance with the policy 7 If "Yes,"
+describe in Schedule O how this is done
+
+13
+14
+15
+
+a
+b
+
+16a
+
+Does the organization have a written whistleblower policy 7
+
+Does the organization have a written document retention and destruction policy 7
+
+Did the process for determining compensation ofthe following persons include a review and approval by
+independent persons, comparability data, and contemporaneous substantiation ofthe deliberation and decision 7
+
+The organization's CEO, ExecutiveDi rector, ortop management official
+
+O ther officers or key employees ofthe organization
+
+If "Yes" to line a or b, describe the process in Schedule O (See instructions )
+
+Did the organization invest in, contribute assets to, or participate in a joint venture or similar arrangement with a
+taxable entity during the year 7
+
+If "Yes," has the organization adopted a written policy or procedure requiring the organization to evaluate its
+participation in joint venture arrangements under applicable federal tax law, and taken steps to safeguard the
+organization's exempt status with respect to such arrangements 7
+
+10a
+
+10b
+
+11
+
+12a
+
+12b
+
+12c
+
+13
+
+14
+
+15a
+
+15b
+
+16a
+
+16b
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+Section C. Disclosure
+
+17
+18
+
+19
+20
+
+List the States with which a copy ofthis Form 990 is required to be filed^-NC
+
+Section 6104 requires an organization to make its Form 1023 (or 1024 if applicable), 990, and 990-T (501(c)
+(3)s only) available for public inspection Indicate how you make these available Check all that apply
+| Own website p" A nother's website p" U pon request
+
+Describe in Schedule whether (and if so, how), the organization makes its governing documents, conflict of
+interest policy, and financial statements available to the public See Additional Data Table
+
+State the name, physical address, and telephone number ofthe person who possesses the books and records ofthe organization ►
+PAGE COX
+
+200 W MO RGAN STREET
+RALEIGH, NC 27601
+
+(919) 828-3876
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Page 7
+
+liMH^'iM Compensation of Officers, Directors,Trustees, Key Employees, Highest Compensated
+
+Employees, and Independent Contractors
+
+Section A. Officers, Directors, Trustees, Key Employees, and Highest Compensated Employees
+
+la Complete this table for all persons required to be listed Report compensation for the calendar year ending with or within the organization's
+tax year Use Schedule J-2 if additional space is needed
+
+#■ List all of the organization's current officers, directors, trustees (whether individuals or organizations), regardless of amount
+of compensation, and current key employees Enter - 0- in columns (D), (E), and (F) if no compensation was paid
+
+#■ List all of the organization's current key employees See instructions for definition of "key employee "
+
+# List the organization's five current highest compensated employees (other than an officer, director, trustee or key employee)
+who received reportable compensation (Box 5 ofForm W-2 and /or Box 7 ofForm 1099-MISC) ofmore than $100,000 from the
+organization and any related organizations
+
+#■ List all of the organization's former officers, key employees, or highest compensated employees who received more than $100, 00
+of reportable compensation from the organization and any related organizations
+
+#■ List all of the organization's former directors or trustees that received, in the capacity as a formerdirectorortrustee ofthe
+organization, more than $10,000 of reportable compensation from the organization and any related organizations
+
+List persons in the following order individual trustees or directors, institutional trustees, officers, key employees, highest
+compensated employees, and formersuch persons
+
+| Check this box ifthe organization did not compensate any current or former officer, director, trustee or key employee
+
+(A)
+
+N ame and T itle
+
+(B)
+
+A verage
+hours
+per
+week
+
+(C)
+
+Position (check all
+that apply)
+
+(D)
+
+Reportable
+compensation
+from the
+organization (W-
+2/1099-MISC)
+
+(E)
+
+Reportable
+compensation
+from related
+organizations
+(W- 2/1099-
+MISC)
+
+(F)
+
+Estimated
+amount of other
+compensation
+from the
+organization and
+related
+organizations
+
+Individual tiustee
+or dirgctor
+
+a
+
+Us
+
+Officei
+
+>-*--
+Q>
+
+3
+-g_
+
+Q
+
+a>
+
+o *
+
+^ .-.
+i£f i J
+
+o
+
+=1
+
+_■
+
+-^J
+
+■
+
+•s.<
+R-
+i\?
+c
+
+~n
+o
+
+=i
+_■
+
+—r
+
+See add'l data
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Page 8
+
+lb Total
+
+246,494
+
+Total number of individuals (including but not limited to those listed above) who received more than
+$100,000 in reportable compensation from the organization^-2
+
+Yes
+
+Did the organization list any former officer, director or trustee, key employee, or highest compensated employee
+on line la 7 If "Yes," complete Schedule J for such individual
+
+For any individual listed on line la, is the sum of reportable compensation and other compensation from the
+organization and related organizations greater than $150,000' If "Yes, " complete Schedule J for such
+individual
+
+Did any person listed on line la receive or accrue compensation from any unrelated organization for services
+rendered to the organization 7 If "Yes," complete Schedule J for such person
+
+No
+
+No
+
+No
+
+No
+
+Section B. Independent Contractors
+
+1 Complete this table for your five highest compensated independent contractors that received more than
+
+$100,000 of compensation from the organization
+
+(A)
+
+Name and business address
+
+(B)
+
+Description of services
+
+(C)
+
+Compensation
+
+METRO PRODUCTIONS
+6005 CHAPEL HILL ROAD
+RALEIGH, NC 27607
+
+138,102
+
+DESIGNHAMMER MEDIA GROUP LLC
+1912 HIGHWAY 54 EAST
+SUITE 201
+
+DURHAM, NC 27713
+
+123,129
+
+2 Total number of independent contractors (including but not limited to those listed above) who received more than
+$100,000 in compensation from the organization ^-2
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Part VIII
+
+Page 9
+
+Statement of Revenue
+
+(A)
+
+Total revenue
+
+(B)
+
+Related or
+exempt
+function
+revenue
+
+(C)
+
+U nrelated
+business
+revenue
+
+(D)
+
+Revenue
+excluded from
+tax under
+sections
+512, 513, or
+514
+
+la
+b
+c
+d
+e
+f
+
+g
+
+h
+
+Federated campaigns .
+
+M embers hip dues .
+
+Fundraising events ....
+
+Related organizations .
+
+Government grants (contributions)
+
+All other contributions, gifts, grants, and
+similar amounts not included above
+
+Noncash contributions included in
+lines 1 a - If $
+
+la
+lb
+lc
+Id
+le
+If
+
+3,529,484
+
+Total. Add lines la-lf
+
+3,529,484
+
+2a
+b
+c
+d
+e
+f
+
+SEMINARS, LUNCHEONS
+
+All other program service revenue
+Total. Add lines 2a-2f .
+
+Business Code
+
+81,315
+
+81,315
+
+81,315
+
+Investment income (including dividends, interest
+
+and other similar amounts) ^
+
+Income from investment of tax-exempt bond proceeds . .
+
+Royalties ^
+
+384
+
+384
+
+(i) Real
+
+(n) Personal
+
+6a
+
+Gross Rents
+
+b
+
+Less rental
+expenses
+
+c
+
+Rental income
+or (loss)
+
+Net rental income or (loss)
+
+(i) Securities
+
+(n) Other
+
+7a
+
+Gross amount
+from sales of
+assets other
+than inventory
+
+b
+
+Less cost or
+other basis and
+sales expenses
+
+322
+
+c
+
+Gain or (loss)
+
+-322
+
+Net gain or (loss )
+
+-322
+
+-322
+
+8a
+
+Gross income from fundraising
+events (not including
+
+of contributions reported on line lc)
+See Part IV, line 18 .
+
+b
+
+c
+
+Less direct expenses
+Net income or (loss) from fundraising events
+
+9a Gross income from gaming activities
+See Part IV, line 19 .
+
+a
+
+b Less direct expenses ... b
+c Net income or (loss) from gaming activities
+
+10a
+
+b
+
+c
+
+Gross sales of inventory, less
+returns and allowances
+
+Less cost of goods sold
+
+a
+b
+
+Net income or (loss) from sales ofinventory
+
+Miscellaneous Revenue
+
+Ha RENTAL REVENUE
+
+b
+
+c
+
+d All other revenue
+
+e Total. Add lines 11a- lid
+
+Business Code
+
+13,110
+
+13,110
+
+13,110
+
+12 Total revenue. See Instructions
+
+3,623,971
+
+81,377
+
+13,110
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Page 10
+
+Statement of Functional Expenses
+
+Section 501(c)(3) and 501(c)(4) organizations must complete all columns.
+
+All other organizations must complete column (A) but are not required to complete columns (B), (C), and (D).
+
+Do not include amounts reported on lines 6b,
+7b, 8b, 9b, and 10b of Part VIII.
+
+(A)
+
+Total expenses
+
+(B)
+
+Program service
+expenses
+
+(C)
+
+Management and
+general expenses
+
+(D)
+
+Fundraising
+expenses
+
+1 Grants and other assistance to governments and organizations
+in the U S See Part IV, line 21
+
+2 Grants and other assistance to individuals in the
+U S See Part IV, line 22
+
+3 Grants and other assistance to governments,
+organizations, and individuals outside the U S See
+Part IV, lines 15 and 16
+
+4 Benefits paid to or for members
+
+5 Compensation of current officers, directors, trustees, and
+key employees ....
+
+6 Compensation not included above, to disqualified persons
+(as defined undersection 4958 (f)(1)) and persons
+described in section 4958(c)(3)(B) ....
+
+7 O ther salaries and wages
+
+8 Pension plan contributions (include section 401(k) and section
+40 3 (b) employer contributions ) ....
+
+11 Fees forservices (non-employees)
+
+e Professional fundraising See Part IV, line 17 .
+
+g Other
+
+12 Advertising and promotion ....
+
+15 Royalties
+
+17 Travel
+
+18 Payments of travel or entertainment expenses for any federal,
+
+19 Conferences, conventions, and meetings ....
+
+20 Interest
+
+24 O ther expenses Itemize expenses not covered above (Expenses
+grouped together and labeled miscellaneous may not exceed 5% of
+total expenses shown on line 25 below )
+
+n n T M T T M f~~
+
+a PRINTING
+
+246,494
+
+158,892
+
+70,082
+
+17,520
+
+1,308,983
+
+1,164,432
+
+106,484
+
+38,067
+
+32,471
+
+27,600
+
+3,572
+
+1,299
+
+141,304
+
+120,239
+
+16,154
+
+4,911
+
+120,682
+
+102,670
+
+13,699
+
+4,313
+
+2,243
+
+2,243
+
+7,871
+
+7,871
+
+41,300
+
+41,300
+
+216,566
+
+184,244
+
+24,583
+
+7,739
+
+54,251
+
+53,671
+
+580
+
+363,983
+
+345,945
+
+18,038
+
+1,702
+
+1,448
+
+193
+
+61
+
+56,313
+
+50,935
+
+3,981
+
+1,397
+
+2,870
+
+2,870
+
+342,214
+
+243,325
+
+98,889
+
+b THIRD PARTY COMPENSATION
+
+295,401
+
+255,401
+
+40,000
+
+C INTERNET &WEBSITE
+
+109, 137
+
+95,787
+
+13,350
+
+104,935
+
+69, 179
+
+35,756
+
+e OTHER PROFESSIONAL
+
+31,843
+
+4,516
+
+3,327
+
+24,000
+
+f All other expenses
+
+68,645
+
+28,181
+
+17,014
+
+23,450
+
+25 Total functional expenses. A dd lines 1 through 24f
+
+3,549,208
+
+2,947,765
+
+325,423
+
+276,020
+
+26 Joint costs. Check here ► f if following SO P 98-2
+Complete this line only if the organization reported in
+column (B)joint costs from a combined educational
+campaign and fundraising solicitation
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Page 11
+
+Balance Sheet
+
+(A)
+
+Beginning of year
+
+(B)
+
+End of year
+
+<b
+
+<s>
+v>
+
+<
+
+5 Receivables from current and former officers, directors, trustees, key employees, and
+highest compensated employees Complete Part II of
+
+6 Receivables from other disqualified persons (as defined under section 4958(f)(1)) and
+persons described in section 4 9 5 8(c)(3)(B) Complete Part II of
+
+53,530
+
+1
+
+34,455
+
+142,016
+
+2
+
+160,776
+
+15,000
+
+3
+
+10,000
+
+4
+
+5
+
+6
+
+7
+
+8
+
+25,078
+
+9
+
+13,529
+
+10a Land, buildings, and equipment cost or other basis Complete Part
+VI of Schedule D
+
+10a
+
+204,085
+
+55,340
+
+10c
+
+53,646
+
+10b
+
+150,439
+
+11
+
+13 I nvestments — program- related See P art IV , line 1 1
+
+15 Otherassets See Part IV , line 1 1
+
+16 Total assets. A dd lines 1 through 1 5 (must equal line 34 ) .
+
+12
+
+13
+
+57,681
+
+14
+
+72,233
+
+19,123
+
+15
+
+34,749
+
+367,768
+
+16
+
+379,388
+
+_j
+
+17 Accounts payable and accrued expenses
+
+21 Escrow or custodial account liability Complete Part IV of Schedule D .
+
+22 Payables to current and former officers, directors, trustees, key
+employees, highest compensated employees, and disqualified
+
+23 Secured mortgages and notes payable to unrelated third parties
+
+24 Unsecured notes and loans payable to unrelated third parties ....
+
+25 Other liabilities Complete Part X of Schedule D
+
+26 Total liabilities. Add lines 17 through 25
+
+121,423
+
+17
+
+64,177
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+19,379
+
+25
+
+13,481
+
+140,802
+
+26
+
+77,658
+
+■/>
+
+o
+re
+
+(13
+
+uD
+
+LL.
+
+O
+
+ril
+</i
+•/>
+
+-z.
+
+Organizations that follow SFAS 117, check here p~ and complete lines 27
+through 29, and lines 33 and 34.
+
+Organizations that do not follow SFAS 117, check here { and complete
+lines 30 through 34.
+
+32 Retained earnings, endowment, accumulated income, or other funds
+
+74,763
+
+27
+
+166,730
+
+152,203
+
+28
+
+135,000
+
+29
+
+30
+
+31
+
+32
+
+226,966
+
+33
+
+301,730
+
+367,768
+
+34
+
+379,388
+
+Form 990 (2009)
+
+Form 990 (2009)
+
+Page 12
+
+Part XI
+
+Financial Statements and Reporting
+
+I - Cash F"Accrual Pother.
+
+Accounting method used to prepare the Form 990
+Ifthe organization changed its method ofaccounting from a pnoryearorchecked "Other," explain in Schedule
+
+2a Were the organization's financial statements compiled or reviewed by an independent accountant 7 .
+
+b Were the organization's financial statements audited by an independent accountant 7
+
+c If "Yes," to 2a or 2b, does the organization have a committee that assumes responsibility for overs ight ofthe
+audit, review, or compilation of its financial statements and selection of an independent accountant 7
+Ifthe organization changed either its overs ight process or selection process during the tax year, explain in
+Schedule
+
+d If "Yes" to line 2a or2b, check a box belowto indicate whetherthe financial statements forthe year were issued
+on a consolidated basis, separate basis, or both
+
+| Separate basis p" Consolidated basis I Both consolidated and separated basis
+
+3a As a result ofa federal award, was the organization required to undergo an audit or audits as set forth in the
+SmgleAuditActandOMBCircularA-133 7
+
+b If "Yes," did the organization undergo the required audit or audits 7 Ifthe organization did not undergo the required
+audit or audits, explain why in Schedule and describe any steps taken to undergo such audits
+
+2a
+
+2b
+
+2c
+
+3a
+
+3b
+
+Yes
+
+Yes
+
+No
+
+No
+
+No
+
+Form 990 (2009)
+
+lefile GRAPHIC print - DO NOT PROCESS | As Filed Data - |
+
+DLN: 934933 19059790l
+
+SCHEDULE A
+
+(Form 990 or
+990EZ)
+
+Department of the Treasury
+Internal Revenue Service
+
+Public Charity Status and Public Support
+
+Complete if the organization is a section 501(c)(3) organization or a section
+4947(a)(1) nonexempt charitable trust.
+
+^ Attach to Form 990 or Form 990-EZ. ^ See separate instructions.
+
+M B No 1545-0047
+
+2009
+
+Open to Public
+Inspection
+
+Name of the organization
+THE JOHN LOCKE FOUNDATION INC
+
+Employer identification number
+
+56-1656943
+
+Part I
+
+Reason for Public Charity Status (All organizations must complete this part.) See instructions
+
+The organization is not a private foundation because it is (For lines 1 through 11, check only one box )
+
+1 | A church, convention of churches, or association of churches section 170(b)(l)(A)(i).
+
+2 I - A school described in section 170(b)(l)(A)(ii). (Attach Schedule E )
+
+3 | A hospital or a cooperative hospital service organization described in section 170(b)(l)(A)(iii).
+
+4 | A medical research organization operated in conjunction with a hospital described in section 170(b) ( 1)(A )(iii). Enterthe
+
+hospital's name, city, and state
+
+10
+11
+
+r
+r
+
+F
+
+r
+r
+
+r
+r
+
+r
+
+An organization operated for the benefit of a college or university owned or operated by a governmental unit described in
+section 170(b)(l)(A)(iv). (Complete Part II )
+
+A federal, state, or local government or governmental unit described in section 170(b)(l)(A)(v).
+
+An organization that normally receives a substantial part of its support from a governmental unit or from the general public
+described in
+
+section 170(b)(l)(A)(vi) (Complete Part II )
+
+A community trust described in section 170(b)(l)(A)(vi) (Complete Part II )
+
+An organization that normally receives (1) more than 33 1/3% of its supportfrom contributions, members hip fees, and gross
+receipts from activities related to its exempt functions— subject to certain exceptions, and (2) no more than 331/3% of
+its support from gross investment income and unrelated business taxable income (less section 511 tax) from businesses
+acquired by the organization afterJune 30, 1975 See section 509(a)(2). (Complete Part III )
+An organization organized and operated exclusively to test for public safety Seesection 509(a)(4).
+
+An organization organized and operated exclusively for the benefit of, to perform the functions of, or to carry out the purposes of
+one or more publicly supported organizations described in section 509(a)(1) orsection 509(a)(2) See section 509(a)(3). Check
+the box that describes the type of supporting organization and complete lines lie through llh
+
+a | Type I b | Type II c | Type III - Functionally integrated d | Type III - Other
+
+By checking this box, I certify that the organization is not controlled directly or indirectly by one or more disqualified persons
+otherthan foundation managers and otherthan one or more publicly supported organizations described in section 509(a)(1) or
+section 509(a)(2)
+
+If the organization received a written determination from the IRS that it is a Type I, Type II orType III supporting organization,
+
+check this box
+
+Since August 17, 2006, has the organization accepted any gift or contribution from any of the
+following persons 7
+
+(i) a person who directly or indirectly controls, either alone or together with persons described in (n)
+and (in) below, the governing body of the the supported organization 7
+
+(ii) a family member of a person described in (i) above 7
+
+(iii) a 35% controlled entity ofa person described in (i) or(n) above 7
+Provide the following information about the supported organization(s)
+
+r
+
+Yes
+
+No
+
+ng(i)
+
+llg(ii)
+
+llg(iii)
+
+(i)
+
+N ame of
+s upported
+organization
+
+(ii)
+
+EIN
+
+(iii)
+
+Type of
+organization
+(described on
+lines 1-9 above
+or I RC section
+
+(see
+instructions ))
+
+(iv)
+
+Is the
+organization in
+col (i) listed in
+your governing
+document 7
+
+Yes
+
+No
+
+(v)
+
+Did you notify the
+organization in
+col (i) of your
+s upport 7
+
+Yes
+
+No
+
+(vi)
+
+Is the
+organization in
+col (i) organized
+in the U S 7
+
+Yes
+
+No
+
+(vii)
+
+A mount of
+s upport 7
+
+Total
+
+For Paperwork Reduction Act Notice, see the Instructions for Form 990
+
+Cat No 11285F
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Page 2
+
+Part II
+
+Support Schedule for Organizations Described in IRC 170(b)(l)(A)(iv) and 170(b)(l)(A)(vi)
+
+(Complete only if you checked the box on line 5, 7, or 8 of Part I.)
+
+Section A. Public Support
+
+Calendar year (or fiscal year beginning
+in)
+
+(a) 2 00 5
+
+(b) 2006
+
+(c) 2007
+
+(d) 2008
+
+(e) 2009
+
+(f ) Total
+
+1 Gifts, grants, contributions, and
+membership fees received (Do not
+include any "unusual
+grants ")
+
+3,158,398
+
+3,032,506
+
+3,148,132
+
+3,189,977
+
+3,529,484
+
+16,058,497
+
+2 Tax revenues levied for the
+
+organization's benefit and either
+paid to or expended on its
+behalf
+
+3 The value ofservices orfacihties
+furnished by a governmental unit to
+the organization without charge
+
+4 Total. Add lines 1 through 3
+
+3,158,398
+
+3,032,506
+
+3,148,132
+
+3,189,977
+
+3,529,484
+
+16,058,497
+
+5 The portion of total contributions
+by each person (other than a
+governmental unit or publicly
+supported organization) included
+on line 1 that exceeds 2% of the
+amount shown on line 11, column
+(f)
+
+13,328,335
+
+6 Public Support. Subtract line 5
+from line 4
+
+2,730,162
+
+Section B. Total Support
+
+(a) 2005
+
+(b) 2006
+
+(c) 2007
+
+(d) 2008
+
+(e) 2009
+
+(f ) Total
+
+3,158,398
+
+12,446
+
+3,148,132
+
+3,189,977
+
+3,529,484
+
+16,058,497
+
+3,841
+
+12,446
+
+6,575
+
+1,658
+
+384
+
+24,904
+
+2,550
+
+2,677
+
+5,227
+
+13,110
+
+13,110
+
+16,101,738
+
+ties, etc (See instructions )
+
+12
+
+399,694
+
+7
+8
+
+Calendar year (or fiscal year
+beginning in)
+Amounts from line 4
+Gross income from interest,
+dividends, payments received on
+securities loans, rents, royalties
+and income from similar
+sources
+
+Net income from unrelated
+business activities, whether or
+not the business is regularly
+carried on
+
+Other income (Explain in Part
+IV ) Do not include gain or loss
+from the sale of capital assets
+Total support (Add lines 7
+through 10)
+
+Gross receipts from related activities, etc
+
+10
+
+11
+
+12
+
+13 First Five Years Ifthe Form 990 is forthe organization's first, second, third, fourth, or fifth tax yearas a
+check this box and stop here
+
+501(c)(3) organization,
+
+Section C. Computation of Public Support Percentage
+
+14
+
+15
+
+16 960 %
+
+16 900 %
+
+Public Support Percentage for 2009 (line 6 column (f) divided by line 11 column (f))
+
+Public Support Percentage for 2008 Schedule A, Part II, line 14
+
+33 1/3% support test — 2009. Ifthe organization did not check the box on line 13, and line 14 is 33 1/3% or more, check this box
+
+and stop here. The organization qualifies as a publicly supported organization ►!
+
+33 1/3% support test— 2008. Ifthe organization did not check the box on line 13 or 16a, and line 15 is 33 1/3% or more, check this
+
+box and stop here. The organization qualifies as a publicly supported organization ►!
+
+10%-f acts-and-circumstances test — 2009. Ifthe organization did not check a box on line 13, 16a, or 16b and line 14
+
+is 10% or more, and ifthe organization meets the "facts and circumstances" test, check this box and stop here. Explain
+
+in Part IV how the organization meets the "facts and circumstances" test The organization qualifies as a publicly supported
+
+organization ^F"
+
+10%-f acts-and-circumstances test — 2008. Ifthe organization did not check a box on line 13, 16a, 16b, or 17a and line
+
+15 is 10% or more, and ifthe organization meets the "facts and circumstances" test, check this box and stop here.
+
+Explain in Part IV how the organization meets the "facts and circumstances" test The organization qualifies as a publicly
+
+supported organization ►!
+
+Private Foundation Ifthe organization did not check a box on line 13, 16a, 16b, 17a or 17b, check this box and see
+
+instructions ►!
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Page 3
+
+Part III
+
+Support Schedule for Organizations Described in IRC 509(a)(2)
+
+(Complete only if you checked the box on line 9 of Part I.)
+
+Section A. Public Support
+
+Calendar year (or fiscal year beginning
+in)
+
+1 Gifts, grants, contributions, and
+membership fees received (Do not
+include any "unusual grants ")
+
+2 Gross receipts from admissions,
+merchandise sold or services
+performed, or facilities furnished in
+any activity that is related to the
+organization's tax-exempt
+purpose
+
+3 Gross receipts from activities that
+are not an unrelated trade or
+business undersection 513
+
+4 Tax revenues levied for the
+organization's benefit and either
+paid to or expended on its
+behalf
+
+5 The value ofservices orfacihties
+furnished by a governmental unit to
+the organization without charge
+
+6 Total. Add lines 1 through 5
+
+7a Amounts included on lines 1, 2,
+and 3 received from disqualified
+persons
+
+b Amounts included on lines 2 and 3
+received from other than
+disqualified persons that exceed
+the greater of $5,000 or 1% of the
+amount on line 13 forthe year
+c Add lines 7a and 7b
+8 Public Support (Subtract line 7c
+from line 6 )
+
+(a) 2005
+
+(b) 2006
+
+(c) 2007
+
+(d) 2008
+
+(e) 2009
+
+(f ) Total
+
+Section B. Total Support
+
+Calendar year (or fiscal year beginning
+in)
+
+9 Amounts from line 6
+10a Gross income from interest,
+
+dividends, payments received on
+securities loans, rents, royalties
+and income from similar
+sources
+
+b Unrelated business taxable
+
+income (less section 511 taxes)
+from businesses acquired after
+June 30, 1975
+
+c Add lines 10a and 10b
+
+11 N et income from unrelated
+business activities not included
+in line 10b, whether or not the
+business is regularly carried on
+
+12 Other income Do not include
+gain or loss from the sale of
+capital assets (Explain in Part
+IV )
+
+13 Total support (Add lines 9, 10c,
+11 and 12 )
+
+14 First Five Years If the Form 990 is
+check this box and stop here
+
+(a) 2005
+
+(b) 2006
+
+(c) 2007
+
+(d) 2008
+
+(e) 2009
+
+(f ) Total
+
+forthe organization's first, second, third, fourth, or fifth tax yearas a 501(c)(3) organization,
+
+Section C. Computation of Public Support Percentage
+
+15 Public Support Percentage for 2009 (line 8 column (f) divided by line 13 column (f))
+
+16 Public support percentage from 2008 Schedule A, Part III, line 15
+
+15
+
+16
+
+Section D. Computation of Investment Income Percentage
+
+17
+18
+19a
+
+20
+
+17
+
+18
+
+Investment income percentage for 2009 (line 10c column (f) divided by line 13 column (f))
+
+Investment income percentage from 2008Schedule A, Part III, line 17
+
+33 1/3% support tests— 2009. Ifthe organization did not check the box on line 14, and line 15 is more than 33 1/3% and line 17 is not
+more than 33 1/3% , check this box and stop here. The organization qualifies as a publicly supported
+organization ►!
+
+33 1/3% support tests— 2008. Ifthe organization did not check a box on line 14 or line 19a, and line 16 is more than 33 1/3% and line
+18 is not more than 33 1/3% , check this box and stop here. The organization qualifies as a publicly supported organization ►!
+Private Foundation Ifthe organization did not check a box on line 14, 19a or 19b, check this box and see instructions ►!
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+Page 4
+
+Part IV
+
+Supplemental Information. Supplemental Information. Complete this part to provide the explanation
+required by Part II, line 10; Part II, line 17a or 17b; or Part III, line 12. Provide any other additional
+information. See instructions
+
+Facts And Circumstances Test
+
+"FACTS AND CIRCUMSTANCES" TEST - 2009 SEE FOLLOWING
+
+Schedule A (Form 990 or 990-EZ) 2009
+
+lefile GRAPHIC print - DO NOT PROCESS | As Filed Data - |
+
+DLN: 934933 19059790l
+
+SCHEDULE D
+
+(Form 990)
+
+Jcpdl 11 1 Icl 11 Ul lllc 1 IcdbUiy
+
+ntemal Revenue Service
+
+Supplemental Financial Statements
+
+Complete if the organization answered "Yes," to Form 990,
+Part IV, line 6, 7, 8, 9, 10, 11, or 12.
+Attach to Form 990. See separate instructions.
+
+M B No 1545-0047
+
+2009
+
+Name of the organization
+
+THE JOHN LOCKE FOUNDATION INC
+
+Employer identification number
+
+56-1656943
+
+Part I
+
+Organizations Maintaining Donor Advised Funds or Other Similar Funds or Accounts. Complete if the
+
+organization answered "Yes" to Form 990, Part IV, line 6.
+
+l
+
+2
+3
+4
+5
+
+Total numberat end of year
+Aggregate contributions to (during year)
+Aggregate grants from (during year)
+Aggregate value at end of year
+
+(a) Donor advised funds
+
+(b) Funds and other accounts
+
+Did the organization inform all donors and donor advisors in writing that the assets held in donor advised
+
+funds are the organization's property, subject to the organization's exclusive legal control 7 I Yes F No
+
+Did the organization inform all grantees, donors, and donor advisors in writing that grant funds may be
+
+used only forchan table purposes and notforthe benefit ofthe donorordonoradvisor, orforany otherpurpose
+
+conferring impermissible private benefit I Yes F No
+
+Part II
+
+Conservation Easements. Complete if the organization answered "Yes" to Form 990, Part IV, line 7.
+
+Purpose(s) of conservation easements held by the organization (check all that apply)
+
+| P reservation ofland for public use (e g , recreation or pleasure) | P reservation ofan historically importantly land area
+| P rotection of natural habitat I P reservation of a certified historic structure
+
+| P reservation of open s pace
+
+Complete lines 2a-2d if the organization held a qualified conservation contribution in the form of a conservation
+easement on the last day ofthe tax year
+
+Held at the End of the Year
+
+a
+
+Total number of conservation easements
+
+2a
+
+b
+
+Total acreage restricted by conservation easements
+
+2b
+
+c
+
+Number of conservation easements on a certified historic structure included in (a)
+
+2c
+
+d
+
+Number of conservation easements included in (c) acquired after 8/17/06
+
+2d
+
+4
+5
+
+6
+
+7
+8
+
+N umber of conservation easements modified, transferred, released, extinguished, or terminated by the organization during
+the taxable year
+
+Number of states where property subject to conservation easement is located
+
+Does the organization have a written policy regarding the periodic monitoring, inspection, handling of violations, and
+enforcement ofthe conservation easements it holds 7 I Yes
+
+Staff and volunteer hours devoted to monitoring, inspecting and enforcing conservation easements during the year
+
+Amount of expenses incurred in monitoring, inspecting, and enforcing conservation easements during the year $
+
+F No
+
+Does each conservation easement reported on line 2(d) above satisfy the requirements of section
+170(h)(4)(B)(i) and 1 7 (h)(4 )(B)(n) 7
+
+V Yes F No
+
+In Part XIV, describe how the organization reports conservation easements in its revenue and expense statement, and
+balance sheet, and include, if applicable, the text ofthe footnote to the organization's financial statements that describes
+the organization's accounting for conservation easements
+
+Part III
+
+Organizations Maintaining Collections of Art, Historical Treasures, or Other Similar Assets.
+
+Complete if the organization answered "Yes" to Form 990, Part IV, line 8.
+
+la Ifthe organization elected, as permitted under SFAS 116, not to report in its revenue statement and balance sheet works of
+
+art, historical treasures, or other similar assets held for public exhibition, education or research in furtherance of public service,
+provide, in Part XIV, the text ofthe footnote to its financial statements that describes these items
+
+b Ifthe organization elected, as permitted under SFAS 116, to report in its revenue statement and balance sheet works ofart,
+historical treasures, or other similar assets held for public exhibition, education, or research in furtherance of public service,
+provide the following amounts relating to these items
+
+(i) Revenues included in Form 990, Part VIII, line 1 $
+
+(") Assets included in Form 990, Pa rtX ► $
+
+2 Ifthe organization received or held works of art, historical t re as u res, or other similar assets forfinancial gain, provide the
+following amounts required to be reported under S FA S 116 relating to these items
+
+a
+b
+
+Revenues included in Form 990, Part VIII, line 1
+Assets included in Form 990, Part X
+
+For Privacy Act and Paperwork Reduction Act Notice, see the Int ructions for Form 990
+
+Cat No 52283D
+
+Schedule D (Form 990) 2009
+
+Schedule D (Form 990) 2009
+
+Part III
+
+Page 2
+
+Organizations Maintaining Collections of Art, Historical Treasures, or Other Similar Assets (continued)
+
+3 Using the organization's accession and other records, check any ofthe following that are a significant use ofits collection
+items (check all that apply)
+
+a I - Public exhibition d l~" Loan or exchange programs
+
+b | Scholarly research e | Other
+
+c | P reservation for future generations
+
+4 Provide a description ofthe organization's collections and explain how they furtherthe organization's exempt purpose in
+Part XIV
+
+5 During the year, did the organization solicit or receive donations of art, historical treasures or other similar
+assets to be sold to raise funds ratherthan to be maintained as part ofthe organization's collection 7
+
+Part IV
+
+F Yes F No
+
+Escrow and Custodial Arrangements. Complete if the organization answered "Yes" to Form 990,
+Part IV, line 9, or reported an amount on Form 990, Part X, line 21.
+
+la Is the organization an agent, trustee, custodian or other intermediary for contributions or other assets not
+included on Form 990, Part X?
+
+b If "Yes," explain the arrangement in Part XIV and complete the following table
+
+F Yes F No
+
+Amount
+
+c
+
+Beginning balance
+
+lc
+
+d
+
+Additions during the year
+
+Id
+
+e
+
+Distributions during the year
+
+le
+
+f
+
+Ending balance
+
+If
+
+2a Did the organization include an amount on Form 990, Part X, line 21 ?
+b If "Yes," explain the arrangement in Part XIV
+
+Part V
+
+F Yes F No
+
+(a)Current Year
+
+(b)Prior Year
+
+(c)Two Years Back
+
+(d)Three Years Back
+
+(e)Four Years Back
+
+la Beginning of year balance
+
+b Contributions
+
+c Investment earnings or losses
+
+d Grants or scholarships
+
+e O ther expenditures for fac ilities
+
+and programs
+
+f A dministrative expenses
+
+g End of year balance
+
+2 Provide the estimated percentage ofthe year end balance held as
+
+a Board designated or quasi-endowment %
+
+b Permanent endowment %
+
+c Term endowment %
+
+3a A re there endowment funds not in the possession of the organization that are held and administered for the
+
+organization by
+
+Yes
+
+No
+
+3a(i)
+
+No
+
+3a(ii)
+
+No
+
+3b
+
+No
+
+Describe in Part XIV the intended uses ofthe organization's endowment funds
+
+Part VI
+
+Investments— Land, Buildings, and Equipment. See Form 990, Part X, line 10.
+
+Description of investment
+
+(a) Cost or other
+basis (investment)
+
+(b)Cost or other
+basis (other)
+
+(c) Accumulated
+depreciation
+
+(d) Book value
+
+204,085
+
+150,439
+
+53,646
+
+e Other
+
+Total. Add lines la-le (Column (d) should equal Form 990, Part X, column (B), line 10(c).) .
+
+53,646
+
+Schedule D (Form 990) 2009
+
+Schedule D (Form 990) 2009 Page 3
+
+Part VII
+
+Investments— Other Securities. See Form 990, Part X, line 12.
+
+(a) Description ofsecunty orcategory
+(including name of security)
+
+(b)Book value
+
+(c) Method of valuation
+Cost or end-of-year market value
+
+Financial derivatives
+
+Closely-held equity interests
+
+ther
+
+Total. (Column (b) should equal Form 990, Part X, col (B) line 12) ►
+
+Part VIE
+
+j Investments— Program Related. See Form 990, Part X, line 13.
+
+(a) Description of investment type
+
+(b) Book value
+
+(c) Method of valuation
+Cost or end-of-year market value
+
+Total. (Column (b) should equal Form 990, Part X, col (B) line 13 ) ►
+
+Part IX
+
+Other Assets. See Form 990, Part X, line 15.
+
+(a) Description
+
+(b) Book value
+
+SALES TAX RECEIVABLE
+
+34,749
+
+Total. (Column (b) should equal Form 990, Part X, col.(B) line 15.) ►
+
+34,749
+
+Part X
+
+Other Liabilities. See Form 990, Part X, line 25.
+
+1 (a) Description of Liability
+
+(b) A mount
+
+Federal Income Taxes
+
+CAPITAL LEASE OBLIGATION
+
+13,4 81
+
+Total. (Column (b) should equal Form 990, Part X, col (B) line 25 ) p.
+
+13,4 81
+
+2. Fin 48 Footnote In Part XIV, provide the text of the footnote to the organization's financial statements that reports the organization's
+liability for uncertain tax positions under FIN 48
+
+Schedule D (Form 990) 2009
+
+Schedule D (Form 990) 2009
+
+Part XI
+
+Page 4
+
+Reconciliation of Change in Net Assets from Form 990 to Financial Statements
+
+l
+
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+Total revenue (Form 990, Part VIII, column (A), line 12)
+
+Total expenses (Form 990, Part IX, column (A), line 25)
+
+Excess or (deficit) forthe year Subtract line 2 from line 1
+
+Net unrealized gains (losses) on investments
+
+Donated services and use of facilities
+
+Investment expenses
+
+Prior period adjustments
+
+Other (Describe in Part XIV)
+
+Total adjustments (net) Add lines 4-8
+
+Excess or (deficit) for the year per financial statements Combine lines 3 and 9
+
+10
+
+3,623,97 1
+
+3,549,208
+
+74,763
+
+74,763
+
+Part XII
+
+Reconciliation of Revenue per Audited Financial Statements With Revenue per Return
+
+a
+b
+c
+d
+e
+
+3
+4
+
+a
+b
+c
+
+Total revenue, gains, and other support per audited financial statements
+Amounts included on line 1 but not on Form 990, Part VIII, line 12
+
+Net unrealized gains on investments
+
+Donated services and use of facilities
+
+Recoveries of prior year grants
+
+Other (Describe in Part XIV)
+
+Add lines 2a through 2d
+
+Subtract line 2efrom line 1
+
+Amounts included on Form 990, Part VIII, line 12, but not on line 1
+Investment expenses not included on Form 990, Part VIII, line 7b
+
+Other (Describe in Part XIV)
+
+Add lines 4a and 4b
+
+2a
+
+2b
+
+2c
+
+2d
+
+4a
+
+4b
+
+Total Revenue Add lines 3and 4c. (This should equal Form 990, Part I, line 12 )
+
+2e
+
+4c
+
+3,623,97 1
+
+3,623,97 1
+
+3,623,97 1
+
+Part XIII
+
+Reconciliation of Expenses per Audited Financial Statements With Expenses per Return
+
+Total expenses and losses per audited financial
+statements
+
+a
+b
+c
+d
+e
+
+3
+4
+
+a
+b
+c
+
+Amounts included on line 1 but not on Form 990, Part IX, line 25
+
+Donated services and use of facilities
+
+Prior year adjustments
+
+ther losses
+
+Other (Describe in Part XIV)
+
+Add lines 2a through 2d
+
+Subtract line 2efrom line 1
+
+Amounts included on Form 990, Part IX, line 25, but not on line 1:
+Investment expenses not included on Form 990, Part VIII, line 7b
+
+Other (Describe in Part XIV)
+
+Add lines 4a and 4b
+
+2a
+
+2b
+
+2c
+
+2d
+
+4a
+
+4b
+
+Total expenses Add lines 3and 4c. (This should equal Form 990, Part I, line 18 )
+
+2e
+
+4c
+
+3,549,208
+
+3,549,208
+
+3,549,208
+
+Part XIV
+
+| Supplemental Information
+
+Complete this part to provide the descriptions required for Part II, lines 3, 5, and 9
+Part V, line 4, Part X, Part XI, line 8, Part XII, lines 2d and 4b, and Part XIII, lines
+additional information
+
+Part III, lines la and 4, Part IV, lines lb and 2b,
+2d and 4b Also complete this part to provide any
+
+Ident if ier
+
+Return Reference
+
+Explanation
+
+Schedule D (Form 990) 2009
+
+lefile GRAPHIC print - DO NOT PROCESS | As Filed Data - | DLN: 93493319059790
+
+SCHEDULE
+
+(Form 990)
+
+Department of the Treasury
+Internal Revenue Service
+
+Supplemental Information to Form 990
+
+Complete to provide information for responses to specific questions on
+Form 990 or to provide any additional information.
+Attach to Form 990.
+
+M B No 1545-0047
+
+9flflQ
+
+Open to Public
+Inspection
+
+Name of the organization
+
+THE JOHN LOCKE FOUNDATION INC
+
+Employer identification number
+
+56-1656943
+
+Identifier
+
+Return Reference
+
+Explanation
+
+ORGANIZATION'S
+MISSION
+
+FORM 990 -
+
+ORGANIZATION'S
+
+MISSION
+
+THE PURPOSE OF THE FOUNDATION IS TO CONDUCT RESEARCH, DISSEMINATE
+INFORMATION, AND ADVANCE PUBLIC UNDERSTANDING OF SOCIETY BASED ON THE
+PRINCIPLES OF INDIVIDUAL LIBERTY, THE VOLUNTARY EXCHANGES OF A FREE MARKET
+ECONOMY, AND LIMITED GOVERNMENT THE FOUNDATION SHALL GIVE PRIORITY TO
+NORTH CAROLINA STATE PUBLIC POLICY ISSUES AND NATIONAL ISSUES AFFECTING
+NORTH CAROLINA
+
+ORGANIZATION'S
+PROCESS USED TO
+REVIEW FORM 990
+
+FORM 990, PAGE 6,
+PART VI, LINE 11
+
+NO REV IEW WAS OR WILL BE CONDUCTED
+
+COMPENSATION
+PROCESS FOR TOP
+OFFICIAL
+
+FORM 990, PAGE 6,
+PART VI, LINE 15A
+
+DETERMINATION AND REVIEW OF COMPENSATION OF THE EXECUTIVE DIRECTOR IS
+PERFORMED BY AN INDEPENDENT COMMITTEE OF THE BOARD THIS COMMITTEE HAS
+AVAILABLE TO IT SALARY SURVEYS AND OTHER COMPARABLES IN THE INDUSTRY
+
+GOVERNING
+DOCUMENTS
+DISCLOSURE
+EXPLANATION
+
+FORM 990, PAGE 6,
+PART VI, LINE 19
+
+NO DOCUMENTS AVAILABLE TO THE PUBLIC
+
+For Paperwork Reduction Act Notice, see the Instructions for Form 990 Cat No 51056K Schedule O (Form 990) 2009
+
+lefile GRAPHIC print - DO NOT PROCESS | As Filed Data - |
+
+DLN: 934933 19059790l
+
+Form 4562
+
+Depsrtrnent of the Tressury
+nternal Revenue Service
+
+Depreciation and Amortization
+
+(Including Information on Listed Property)
+
+^ See separate instructions. ► Attach to your tax return.
+
+OMB No 1545-0172
+
+2009
+
+Attachment
+Sequence N o 67
+
+Name(s) shown on return
+
+THE JOHN LOCKE FOUNDATION INC
+
+Business or activity to which this form relates
+INDIRECT DEPRECIATION
+
+Identifying number
+
+56-1656943
+
+Part I
+
+Election To Expense Certain Property Under Section 179
+
+Note: If you have any listed property, complete Part V before you complete Part I.
+
+1 M aximum amount See the instructions for a higher limit for certain businesses ....
+
+2 Total cost of section 179 property placed in service (see instructions)
+
+3 Threshold cost of section 179 property before reduction in limitation (see instructions)
+
+4 Reduction in limitation Subtract line 3 from line 2 If zero or less, enter -0-
+
+5 Dollar limitation fortax year Subtract line 4 from line 1 Ifzero or less, enter - 0- If married filing
+separately, see instructions
+
+250,000
+
+800,000
+
+6
+
+(a) Description of property
+
+(b) Cost (business use
+only)
+
+(c) E lected cost
+
+6
+
+7 Listed property Enter the amount from line 29 7
+
+8 Total elected cost of section 179 property Add amounts in column (c), lines 6 and 7
+
+9 Tentative deduction Enter the smaller of line 5 or line 8
+
+10Carryoverofdisalloweddeductionfromhnel3ofyour2008Form 4562
+
+11 Business income limitation Enter the smaller of business income (not less than zero) or line 5 (see instructions)
+
+12 Section 179 expense deduction Add lines 9 and 10, but do not enter more than line 11
+
+13 Carryoverofdisallowed deduction to 2010 Add lines 9 and 10, less line 12
+
+13
+
+10
+
+11
+
+12
+
+Note: Do not use Part II or Part III below for listed property. Instead, use Part V.
+
+Part II
+
+Special Depreciation Allowance and Other Depreciation (Do not include listed property
+
+/ ) (See instructions )
+
+14 Special depreciation allowance for qualified property (other than listed property) placed in service during the
+tax year (see instructions)
+
+14
+
+16,850
+
+15
+
+16
+
+12,733
+
+Part III
+
+MACRS Depreciation (Do not include listed property.) (See instructions.)
+
+Section A
+
+17 MACRS deductions for assets placed in service in tax years beginning before 2009
+
+17
+
+17,943
+
+18 if you are electing to group any assets placed in service during the tax year into one or more
+general asset accounts, check here ....
+
+Section B— Assets Placed in Service During 2008 Tax Year Using the General Depreciation System
+
+(a) C lass ification of
+property
+
+(b) M onth and
+year placed in
+service
+
+(c) Basis for
+depreciation
+(business/investment
+use
+
+only— see instructions)
+
+(d) Recovery
+period
+
+(e) Convention
+
+(f ) Method
+
+(g)Depreciation
+deduction
+
+19a 3-year property
+
+b 5-year property
+
+6,848
+
+5
+
+HY
+
+200 DB
+
+1,363
+
+c 7 - year property
+
+5,626
+
+7
+
+HY
+
+200 DB
+
+804
+
+d 1 0- year property
+
+e 1 5-year property
+
+f 20-year property
+
+g 2 5- year property
+
+25 yrs
+
+S/L
+
+h Residential rental
+property
+
+27 5 yrs
+
+MM
+
+S/L
+
+27 5 yrs
+
+MM
+
+S/L
+
+i N onres idential real
+property
+
+39 yrs
+
+MM
+
+S/L
+
+MM
+
+S/L
+
+Section C— Assets Placed in Service During 2009 Tax Year Using the Alternative Depreciation System
+
+20a Class life
+
+S/L
+
+b 12-year
+
+12 yrs
+
+S/L
+
+c 40-year
+
+40 yrs
+
+MM
+
+S/L
+
+Summary (see instructions)
+
+Part IV
+
+21 Listed property Enter amount from line 28
+
+22 Total. Add amounts from line 12, lines 14 through 17, lines 19 and 20 in column (g), and line 21 Enter here
+and on the appropriate lines of your return Partnerships and S corporations— see instructions
+
+23 For assets shown above and placed in service during the current year, enterthe
+portion of the basis attributable to section 263A costs
+
+23
+
+21
+
+22
+
+49,693
+
+For Paperwork Reduction Act Notice, see separate instructions.
+
+Cat No 12906N
+
+Form 4562 (2009)
+
+Form 4562 (2009)
+
+Part V
+
+Page 2
+
+Listed Property (Include automobiles, certain other vehicles, cellular telephones, certain computers, and
+property used for entertainment, recreation, or amusement.)
+
+Note: For any vehicle for which you are using the standard mileage rate or deducting lease expense,
+
+complete only 24a, 24b, columns (a) through (c) of Section A, all of Section B, and Section C if applicable.
+
+Section A— Depreciation and Other Information (Caution: See the instructions for limits for passenger automobiles.)
+
+24a Do you have evidence to support the business/investment use claimed?
+
+rVesT
+
+No
+
+24b If "Yes," is the evidence written?
+
+rVesT
+
+No
+
+(a)
+
+Type of property (list
+vehicles first)
+
+(b)
+
+Date placed in
+service
+
+(c)
+
+Business/
+investment
+
+use
+percentage
+
+(d)
+
+Cost or other
+basis
+
+(e)
+
+Basis for depreciation
+(business/ investment
+use only)
+
+(0
+
+Recovery
+period
+
+(g)
+
+Method/
+Convention
+
+(h)
+
+Depreciation/
+deduction
+
+(i)
+
+Elected
+section 179
+cost
+
+25Special depreciation allowance for qualified listed property placed in service during the tax year and used more than
+50% in a qualified business use (see instructions)
+
+25
+
+26 Property used more than 50% in a qualified business use
+
+%
+
+%
+
+%
+
+27 Property used 50% or less in a qualified business use
+
+%
+
+S/L-
+
+%
+
+S/L-
+
+%
+
+S/L-
+
+28 Add amounts in column (h), lines 25 through 27 Enter here and on line 21, page 1
+
+29 Add amounts in column (i), line 26 Enter here and on line 7, page 1
+
+28
+
+29
+
+Section B— Information on Use of Vehicles
+
+Complete this section for vehicles used by a sole proprietor, partner, or other "more than 5% owner," or related person
+If you provided vehicles to your employees, first answer the questions in Section C to see if you meet an exception to completing this section for those vehicles
+
+30Total business/investment miles driven during the
+year (do not include commuting miles)
+
+31Total commuting miles driven during the year
+32Total other personal(noncommuting) miles driven
+33Total miles driven during the year Add lines 30
+
+34 Was the vehicle available for personal use
+during off-duty hours 7
+
+35 Was the vehicle used primarily by a more than 5%
+owner or related person 7
+
+36 Is another vehicle available for personal use 7
+
+(a)
+
+Vehicle 1
+
+(b)
+
+Vehicle 2
+
+(c)
+
+Vehicle 3
+
+(d)
+
+Vehicle 4
+
+(e)
+
+Vehicle 5
+
+(f)
+
+Vehicle 6
+
+Yes
+
+No
+
+Yes
+
+No
+
+Yes
+
+No
+
+Yes
+
+No
+
+Yes
+
+No
+
+Yes
+
+No
+
+Section C— Questions for Employers Who Provide Vehicles for Use by Their Employees
+
+Answer these questions to determine if you meet an exception to completing Section B for vehicles used by employees who are not more than
+5% owners or related persons (see instructions)
+
+37 Do you maintain a written policy statement that prohibits all personal use of vehicles, including commuting, by your
+
+38 Do you maintain a written policy statement that prohibits personal use of vehicles, except commuting, by your
+employees 7 See the instructions for vehicles used by corporate officers, directors, or 1% or more owners ....
+
+40 Do you provide more than five vehicles to your employees, obtain information from your employees about the use of the
+
+41 Do you meet the requirements concerning qualified automobile demonstration use 7 (See instructions ) . . . .
+Note: Ifyour answerto 37, 38, 39, 40, or41 is "Yes," do not complete Section B forthe covered vehicles
+
+Yes
+
+No
+
+WttTvTm Amortization
+
+(a)
+
+Description of costs
+
+(b)
+
+Date
+amortization
+begins
+
+(c)
+
+A mortizable
+amount
+
+(d)
+
+Code
+section
+
+(e)
+
+A mortization
+
+period or
+percentage
+
+(f)
+
+A mortization for
+this year
+
+42 A mortization of costs that begins during your 2009 tax year (see instructions)
+
+See Additional Data Table
+
+43 Amortization of costs that be
+
+44 Total. Add amounts in colum
+
+gan before your 2
+n (f) See the mstr
+
+009 tax year
+
+uctions for where to report
+
+43
+44
+
+2,565
+6,620
+
+Form 4562(2009)
+
+Additional Data
+
+Software ID
+Software Version
+EIN
+Name
+
+56-1656943
+
+THE JOHN LOCKE FOUNDATION INC
+
+Form 4562, Part VI, Line 42, Amortization of costs that begins during your 2007 tax year (see page 11 of
+
+the instructions):
+
+(a)
+
+Description of costs
+
+(b)
+Date
+amortization
+begins
+
+(c)
+
+Amortizable
+amount
+
+(d)
+Code
+section
+
+(e)
+
+Amortization
+
+period or
+percentage
+
+(f)
+
+Amortization for
+this year
+
+CJ ONLINE HOME PAGE
+
+2009-09-09
+
+2,200
+
+3
+
+611
+
+CJ ONLINE HOMEPAGE R
+
+2009-10-01
+
+8,000
+
+709
+
+3
+
+2,000
+
+JOHN LOCKE REDESIGN
+
+2010-03-25
+
+3,500
+
+3
+
+389
+
+JOHN LOCKE REDESIGN
+
+2010-04-21
+
+6,200
+
+3
+
+517
+
+JOHN LOCKE REDESIGN
+
+2010-05-31
+
+3,500
+
+3
+
+194
+
+JOHN LOCKE REDESIGN
+
+2010-06-03
+
+12,400
+
+3
+
+344
+
+Additional Data
+
+Software ID
+Software Version
+EIN
+Name
+
+56-1656943
+
+THE JOHN LOCKE FOUNDATION INC
+
+Form 990, Part VII - Compensation of Officers, Directors,Trustees, Key Employees, Highest
+Compensated Employees, and Independent Contractors
+
+(A)
+
+N ame and T itle
+
+(B)
+
+A verage
+hours
+per
+week
+
+(C)
+
+Position (check al
+that apply)
+
+II
+
+H Q.
+O C
+
+IT
+IT
+
+10
+
+o
+
+O
+1
+
+(D)
+
+Reportable
+compensation
+from the
+organization (W-
+2/1099-MISC)
+
+(E)
+
+Reportable
+compensation
+from related
+organizations
+(W- 2/1099-
+MISC)
+
+(F)
+
+Estimated
+amount of other
+compensation
+from the
+organization and
+related
+organizations
+
+JOHN HOOD
+PRESIDENT
+BRUCE BABCOCK
+
+HERB BERKOWITZ
+
+CHARLES S CARTER
+
+DR JAMES S FULGHUM
+
+CHARLES F FULLER
+
+BILL GRAHAM
+
+RO BERT L LUDDY
+
+ASSAD MEYMANDI MD PHD
+
+BAKER A MITCHELL JR
+
+DR CARL MUMPOWER
+
+J ARTHUR POPE
+
+THOMAS H RO BERG
+
+DAVID M STOVER
+
+J M BRYAN TAYLOR
+
+ANDY WELLS
+
+KORY SWANSON
+VP
+
+40 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+1 00 X
+
+40 00
+
+142,579
+
+103,915
+
+Form 990, Part IX - Statement of Functional Expenses - 24a - 24e Other Expenses
+
+Do not include amounts reported on line
+
+fih Rh Oil anW 1flh rtf Part X/TTT
+\JLt / OLf f ZflJf a II \J J. KJLf %JI rait Villi
+
+(A)
+
+1 Ulul GA|JGIlaGa
+
+(B)
+
+Dm/tram CAmifA
+r 1 Uy 1 a 1 1 1 sclVlliC
+
+expenses
+
+(C)
+
+1*1 a lldycil It 1 1 L a I1U
+
+general expenses
+
+(D)
+
+r UI1UI a la Illy
+
+expenses
+
+PRINTING
+
+342,214
+
+243,325
+
+98,889
+
+THIRD PARTY COMPENSATION
+
+295,401
+
+255,401
+
+40,000
+
+INTERNET & WEBSITE
+
+109,137
+
+95,787
+
+13,350
+
+P0 STAGE
+
+104,935
+
+69,179
+
+35,756
+
+OTHER PROFESSIONAL
+
+31,843
+
+4,516
+
+3,327
+
+24,000
+
+## Notes
+
+- 自動収集された未処理ノート。notes/ フォルダへの統合前に内容と出典を確認する。
