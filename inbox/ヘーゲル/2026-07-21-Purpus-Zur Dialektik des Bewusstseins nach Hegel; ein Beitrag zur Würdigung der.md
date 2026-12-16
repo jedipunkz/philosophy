@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: processed
+processed_to: "notes/西洋哲学/近代/ヘーゲル-精神現象学.md"
 ---
 
 # Zur Dialektik des Bewusstseins nach Hegel; ein Beitrag zur Würdigung der Phänomenologie des Geistes

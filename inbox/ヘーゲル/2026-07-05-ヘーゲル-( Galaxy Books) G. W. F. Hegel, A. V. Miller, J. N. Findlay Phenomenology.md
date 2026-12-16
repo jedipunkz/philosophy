@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: processed
+processed_to: "notes/西洋哲学/近代/ヘーゲル-精神現象学.md"
 ---
 
 # ( Galaxy Books) G. W. F. Hegel, A. V. Miller, J. N. Findlay Phenomenology Of Spirit Oxford University Press, USA ( 1979)

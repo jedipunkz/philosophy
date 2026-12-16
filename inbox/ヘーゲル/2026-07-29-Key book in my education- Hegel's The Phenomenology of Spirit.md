@@ -16,7 +16,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "Abstract が連載企画の説明のみで、本書の内容について反映できる情報がない"
 ---
 
 # Key book in my education: Hegel's The Phenomenology of Spirit

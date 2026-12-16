@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: Pinkard 訳は 2026-07-07-ヘーゲル-...translated-by-terry-pinkard を processed として採用（本件は刊行前の草稿版）"
 ---
 
 # GWFHegel 1807 Phänomenologie Des Geistes= Phenomenology Of Spirit
