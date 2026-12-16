@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: 2026-08-15-Kalkavage-... を processed として採用"
 ---
 
 # Peter Kalkavage The Logic Of Desire An Introduction To Hegel's Phenomenology Of Spirit

@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: Kojève の講義録は 2026-07-23-Alexandre Kojève-... を processed として採用"
 ---
 
 # Introduction To The Reading Of Hegel

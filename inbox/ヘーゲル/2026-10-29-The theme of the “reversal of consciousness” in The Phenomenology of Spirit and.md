@@ -16,7 +16,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: processed
+processed_to: "notes/西洋哲学/近代/ヘーゲル-精神現象学.md"
 ---
 
 # The theme of the “reversal of consciousness” in The Phenomenology of Spirit and the mysteries of the evolution of Hegel’s systemic projects

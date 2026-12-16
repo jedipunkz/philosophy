@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: Inwood 訳は 2026-07-03-g.w.hegel-the phenomenology of spirit translation... を processed として採用"
 ---
 
 # Michael Inwood, Hegel The Phenomenology Of Spirit

@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: Miller 訳は 2026-07-05-ヘーゲル-( Galaxy Books)... を processed として採用"
 ---
 
 # Phenomenology Of Spirit G. W. F. Hegel

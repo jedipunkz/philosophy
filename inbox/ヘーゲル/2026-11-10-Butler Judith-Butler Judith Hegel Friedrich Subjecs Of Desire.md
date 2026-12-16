@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: 2026-07-04-Judith Butler-... を processed として採用"
 ---
 
 # Butler Judith Hegel Friedrich Subjecs Of Desire

@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: processed
+processed_to: "notes/西洋哲学/近代/ヘーゲル-精神現象学.md"
 ---
 
 # The Logic of Desire: an Introduction to Hegel's Phenomenology of Spirit (2007)

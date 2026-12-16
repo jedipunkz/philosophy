@@ -17,7 +17,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "重複: The Cambridge Companion to Hegel は 2026-10-17-H.S. HARRIS... を processed として採用"
 ---
 
 # Frederick Beiser The Cambridge Companion To Hegel

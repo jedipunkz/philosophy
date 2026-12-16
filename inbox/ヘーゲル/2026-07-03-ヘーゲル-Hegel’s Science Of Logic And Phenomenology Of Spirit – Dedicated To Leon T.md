@@ -16,7 +16,8 @@ tags:
   - "近代哲学"
   - "弁証法"
   - "観念論"
-status: raw
+status: ignored
+ignore_reason: "品質不良: 著者不明の自己出版文書で、内容が支離滅裂でありヘーゲル研究として利用できない"
 ---
 
 # Hegel’s Science Of Logic And Phenomenology Of Spirit – Dedicated To Leon Trotsky – A Prophetic Leader
